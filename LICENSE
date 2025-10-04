@@ -1,0 +1,8 @@
+This program includes code derived from camellia-encrypt.c, originally
+written by wolfSSL Inc. (Copyright 2006-2020).
+
+The original code is licensed under the GNU General Public License
+version 2 or later. This program is also licensed under the GPL v2 or later.
+
+You can find the original source and license at:
+https://www.wolfssl.com
