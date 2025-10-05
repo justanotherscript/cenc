@@ -40,7 +40,7 @@ Popular encryption tools comparison.
 | Free           |✅ Yes          |✅ Yes          |✅ Yes          |✅ Yes          |✅ Bundled      |✅ Yes         |
 | Open Source    |✅ GPLv2        |✅ GPLv3        |✅ Multi        |✅ LGPL         |❌ No           |✅ GPLv3       |
 | Cross-Platform |✅ Yes          |✅ Yes          |✅ Yes          |❌ No           |❌ No           |✅ Yes         |
-| Size           |✅ 21.6 kB      |✅ 3 MiB        |❌ 20 MiB       |✅ 2 MiB        |✅ N/A          |❌ 50 MiB      |
+| Size           |✅ 21.5 kB      |✅ 3 MiB        |❌ 20 MiB       |✅ 2 MiB        |✅ N/A          |❌ 50 MiB      |
 | Portable       |✅ Yes          |✅ Yes          |✅ Yes          |❌ No           |✅ Yes          |❌ No          |
 | Permissions    |✅ None         |✅ None         |❌ Admin        |❌ Admin        |❌ Admin        |❌ Admin       |
 | Ease-Of-Use    |✅ Easy         |✅ Easy         |❌ Hard         |✅ Easy         |✅ Easy         |🟧 Medium      |
