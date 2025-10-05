@@ -2,6 +2,7 @@
  * Licensed under GPL v2 or later.
  */
 
+
 #include <stdio.h>
 #include <unistd.h>
 #include <termios.h>
@@ -209,7 +210,7 @@ int CamelliaDecrypt(Camellia* cam, byte* key, int size, FILE* inFile,
 void help()
 {
     printf("\n~~~~~~~~~~~~~~~~~~~~|Help|~~~~~~~~~~~~~~~~~~~~~\n\n");
-    printf("Usage: ./cenc <-option> <KeySize> <-i file.in> "
+    printf("Usage: ./cenc <-option> <-i file.in> "
         "<-o file.out>\n\n");
     printf("Options\n");
     printf("-d    Decryption\n-e    Encryption\n-h    Help\n");
@@ -249,18 +250,6 @@ int NoEcho(char* key, int size)
     return 0;
 }
 
-int SizeCheck(int size)
-{
-    int ret = 0;
-
-    if (size != 256) {
-        /* if the entered size does not match acceptable size */
-        printf("Invalid Camellia key size\n");
-        ret = -1080;
-    }
-
-    return ret;
-}
 
 int main(int argc, char** argv)
 {
@@ -279,16 +268,14 @@ int main(int argc, char** argv)
     int    size = 0;
     char   choice = 'n';
 
-    while ((option = getopt(argc, argv, "d:e:i:o:h")) != -1) {
+    while ((option = getopt(argc, argv, "dei:o:h")) != -1) {
         switch (option) {
             case 'd': /* if entered decrypt */
-                size = atoi(optarg);
-                ret = SizeCheck(size);
+                size = 256;
                 choice = 'd';
                 break;
             case 'e': /* if entered encrypt */
-                size = atoi(optarg);
-                ret = SizeCheck(size);
+                size = 256;
                 choice = 'e';
                 break;
             case 'h': /* if entered 'help' */
@@ -327,7 +314,7 @@ int main(int argc, char** argv)
             CamelliaDecrypt(&cam, key, size, inFile, outFile);
     }
     else if (choice == 'n') {
-        printf("Must select either -e[256] or -d[256] for \
+        printf("Must select either -e or -d for \
                 encryption and decryption\n");
     }
 
