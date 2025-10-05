@@ -17,11 +17,11 @@ gcc cenc.c -o cenc -lwolfssl
 ### Ussage
 Encryption:
 ```
-cenc -e256 -i inputfile -o outputfile
+cenc -e -i inputfile -o outputfile
 ```
 Decryption:
 ```
-cenc -d256 -i inputfile -o outputfile
+cenc -d -i inputfile -o outputfile
 ```
 
 ### OS supported
