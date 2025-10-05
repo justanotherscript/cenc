@@ -2,7 +2,6 @@
  * Licensed under GPL v2 or later.
  */
 
-
 #include <stdio.h>
 #include <unistd.h>
 #include <termios.h>
