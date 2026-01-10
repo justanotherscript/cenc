@@ -23,6 +23,10 @@ mkdir ~/wolfssl
 ```
 
 ```
+mv cenc.c ~/wolfssl/
+```
+
+```
 cd ~/wolfssl
 ```
 
