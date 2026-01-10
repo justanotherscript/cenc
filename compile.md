@@ -72,3 +72,12 @@ cc -o cenc cenc.c \
     -lpthread \
     -lm
 ```
+
+compile it dynamicly
+```
+cc -o cenc cenc.c \
+    -I$HOME/wolfssl/install/include \
+    -L$HOME/wolfssl/install/lib \
+    -lwolfssl \
+    -Wl,-rpath,$HOME/wolfssl/install/lib
+```
