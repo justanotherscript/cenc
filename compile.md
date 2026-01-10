@@ -55,3 +55,20 @@ gmake
 ```
 gmake install
 ```
+
+
+The binary gets compiled from ~/wolfssl
+```
+cd ..
+```
+
+Compile it staticly (recommended)
+```
+cc -o cenc cenc.c \
+    -I$HOME/wolfssl/install/include \
+    -L$HOME/wolfssl/install/lib \
+    -static \
+    -lwolfssl \
+    -lpthread \
+    -lm
+```
