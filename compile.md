@@ -49,4 +49,9 @@ cd src/wolfssl
 ```
 
 ```
+gmake
+```
+
+```
+gmake install
 ```
