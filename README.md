@@ -24,6 +24,10 @@ FreeBSD --> planned
 
 OpenBSD --> tested
 
+### Building
+
+See For compilation instructions, see [compile.md](compile.md)
+
 
 ### Comparison
 Popular encryption tools comparison.
