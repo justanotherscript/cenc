@@ -7,13 +7,6 @@
 cenc (camellia encrypt) - stupid simple file encryption written in pure C
 
 
-### How to compile
-
-Dependency: libwolfssl-dev (linux)
-```
-gcc cenc.c -o cenc -lwolfssl
-```
-
 ### Ussage
 Encryption:
 ```
@@ -25,7 +18,7 @@ cenc -d -i inputfile -o outputfile
 ```
 
 ### OS supported
-linux --> tested
+Linux --> tested
 
 FreeBSD --> planned
 
