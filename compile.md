@@ -14,7 +14,7 @@ information: On OpenBSD these instructions are only to get the binary compiled w
 Of course you can also get it from github this is just an example:
 
 
-Download wolfssl-5.8.4.zip from https://www.wolfssl.com/download/.
+Download wolfssl-5.8.4.zip from https://www.wolfssl.com/download/ and optional check the integrity by verifying the SHA256 checksum.
 
 Lets say the downloaded zip gets extracted under following path:
 
