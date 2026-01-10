@@ -9,7 +9,7 @@ gcc cenc.c -o cenc -lwolfssl
 
 OpenBSD:
 
-information: In OpenBSD these instructions are only to get the binary compiled without missing with the systems own crypto lib.
+information: In OpenBSD these instructions are only to get the binary compiled without messing with the systems own crypto lib.
 
 Of course you can also get it from github this is just an example:
 
