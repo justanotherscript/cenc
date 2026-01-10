@@ -1,6 +1,6 @@
 ### How to compile
 
-##Linux:
+Linux:
 
 Dependency: libwolfssl-dev 
 ```
