@@ -38,7 +38,7 @@ mv wolfssl-5.8.4-stable src/wolfssl
 cd src/wolfssl
 ```
 
-# Now configure should exist
+### Now configure should exist
 ```
 ./configure --prefix=$HOME/wolfssl/install \
     --enable-camellia \
@@ -46,4 +46,7 @@ cd src/wolfssl
     --enable-sha256 \
     --enable-static \
     --enable-shared
+```
+
+```
 ```
