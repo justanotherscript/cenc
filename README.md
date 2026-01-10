@@ -18,11 +18,12 @@ cenc -d -i inputfile -o outputfile
 ```
 
 ### OS supported
-Linux --> tested
 
-FreeBSD --> planned
+Linux --> tested ✅
 
-OpenBSD --> tested
+FreeBSD --> tested ✅
+
+OpenBSD --> tested ✅
 
 ### Building
 
