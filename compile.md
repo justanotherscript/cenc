@@ -33,3 +33,17 @@ mkdir -p src build install
 ```
 mv wolfssl-5.8.4-stable src/wolfssl
 ```
+
+```
+cd src/wolfssl
+```
+
+# Now configure should exist
+```
+./configure --prefix=$HOME/wolfssl/install \
+    --enable-camellia \
+    --enable-pwdbased \
+    --enable-sha256 \
+    --enable-static \
+    --enable-shared
+```
