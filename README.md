@@ -29,7 +29,7 @@ linux --> tested
 
 FreeBSD --> planned
 
-OpenBSD --> planned
+OpenBSD --> tested
 
 
 ### Comparison
