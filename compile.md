@@ -4,7 +4,7 @@ Linux:
 
 Dependency: libwolfssl-dev 
 ```
-gcc cenc.c -o cenc -lwolfssl
+gcc cenc.c -o cenc -lwolfssl --static
 ```
 
 FreeBSD and OpenBSD:
