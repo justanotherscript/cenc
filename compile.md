@@ -29,3 +29,7 @@ cd ~/wolfssl
 ```
 mkdir -p src build install
 ```
+
+```
+mv wolfssl-5.8.4-stable src/wolfssl
+```
