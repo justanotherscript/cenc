@@ -16,7 +16,7 @@ Of course you can also get it from github this is just an example:
 
 Download wolfssl-5.8.4.zip from https://www.wolfssl.com/download/ and optional check the integrity by verifying the SHA256 checksum.
 
-Lets say the downloaded zip gets extracted under following path:
+Lets say we create ~/wolfssl only to build the binary and after that we can move it to another place and just delete the folder.
 
 ```
 mkdir ~/wolfssl
