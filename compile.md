@@ -39,7 +39,7 @@ mv wolfssl-5.8.4-stable ~/wolfssl/src/wolfssl
 ```
 
 ```
-cd src/wolfssl
+cd ~/wolfssl/src/wolfssl
 ```
 
 ### Now configure should exist
