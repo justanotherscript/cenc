@@ -25,6 +25,8 @@ FreeBSD --> tested ✅
 
 OpenBSD --> tested ✅
 
+MacOS/ Darwin (not tested but in progress)
+
 ### Building
 
 See For compilation instructions, see [compile.md](compile.md)
