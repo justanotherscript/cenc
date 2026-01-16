@@ -86,5 +86,5 @@ cc -o cenc cenc.c \
     -Wl,-rpath,$HOME/wolfssl/install/lib
 ```
 
-MacOS/Darwin:
+### MacOS/Darwin:
 Same steps as FreeBSD/OpenBSD but before cc can be invoked a popup appears to install the necessary devolopment tools.
