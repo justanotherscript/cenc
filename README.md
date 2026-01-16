@@ -13,11 +13,16 @@ Note: You can choose any file extension you like. If you use the same name for b
 
 
 Encryption:
-Example: cenc -e -i test.pdf -o test.pdf.crypt
 
 ```
 cenc -e -i inputfile -o outputfile
 ```
+Example:
+```
+cenc -e -i test.pdf -o test.pdf.crypt
+```
+
+
 Decryption:
 ```
 cenc -d -i inputfile -o outputfile
