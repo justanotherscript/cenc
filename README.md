@@ -27,6 +27,10 @@ Decryption:
 ```
 cenc -d -i inputfile -o outputfile
 ```
+Example:
+```
+cenc -d -i test.pdf.crypt -o test.pdf
+```
 
 ### OS supported
 
