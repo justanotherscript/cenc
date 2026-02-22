@@ -1,13 +1,13 @@
 ### How to compile
 
-Linux:
+### Linux:
 
 Dependency: libwolfssl-dev 
 ```
 gcc cenc.c -o cenc -lwolfssl --static
 ```
 
-FreeBSD and OpenBSD:
+### FreeBSD and OpenBSD:
 
 information: On OpenBSD these instructions are only to get the binary compiled without messing with the systems own crypto lib.
 
