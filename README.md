@@ -34,7 +34,17 @@ cenc -d -i test.pdf.crypt -o test.pdf
 
 ### OS supported
 
-<pre> ```text OS SUPPORTED --=[ OS MATRIX ]=-- linux ok freebsd|hardenedbsd ok openbsd ok macos/darwin wip -- eof -- ``` </pre>
+```text
+OS SUPPORTED
+--=[ OS MATRIX ]=--
+
+linux               ok
+freebsd|hardenedbsd ok
+openbsd             ok
+macos/darwin        wip
+
+-- eof --
+```
 
 ### Building
 
