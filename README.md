@@ -34,13 +34,14 @@ cenc -d -i test.pdf.crypt -o test.pdf
 
 ### OS supported
 
-Linux --> tested ✅
+--=[ OS MATRIX ]=--
 
-FreeBSD --> tested ✅
+linux               ok
+freebsd|hardenedbsd ok
+openbsd             ok
+macos/darwin        wip
 
-OpenBSD --> tested ✅
-
-MacOS/ Darwin (not tested but in progress)
+-- eof --
 
 ### Building
 
