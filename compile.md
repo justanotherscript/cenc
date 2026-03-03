@@ -23,7 +23,7 @@ mkdir ~/wolfssl
 ```
 
 ```
-mv wolfssl-5.8.4 ~/wolfssl/
+mv wolfssl-5.8.4-stable ~/wolfssl/
 ```
 
 ```
