@@ -59,7 +59,7 @@ Popular encryption tools comparison.
 | Portable       |✅ Yes          |✅ Yes          |✅ Yes          |❌ No           |✅ Yes          |❌ No          |
 | Permissions    |✅ None         |✅ None         |❌ Admin        |❌ Admin        |❌ Admin        |❌ Admin       |
 | Ease-Of-Use    |✅ Easy         |✅ Easy         |❌ Hard         |✅ Easy         |✅ Easy         |🟧 Medium      |
-| Cipher         |✅ Camellia-256 |✅ XChaCha20    |✅ AES-256      |✅ AES-256      |🟧 AES-128/256  |✅ AES-256     |
+| Cipher         |✅ Camellia-256 |✅ XChaCha20    |✅ AES-256/other|✅ AES-256      |🟧 AES-128/256  |✅ AES-256     |
 | Key Derivation |✅ PBKDF2       |✅ Argon2       |✅ PBKDF2       |❌ SHA-256      |❓ Unknown      |✅ Scrypt      |
 | Data Integrity |✅ Always       |✅ Always       |❌ No           |❌ No           |❓ Unknown      |✅ Always      |
 | Deniability    |✅ Always       |✅ Supported    |✅ Supported    |❌ No           |❌ No           |❌ No          |
