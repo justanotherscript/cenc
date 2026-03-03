@@ -32,10 +32,9 @@ Example:
 cenc -d -i test.pdf.crypt -o test.pdf
 ```
 
-### OS supported
+### OS SUPPORTED
 
 ```text
-OS SUPPORTED
 --=[ OS MATRIX ]=--
 
 linux               ok
