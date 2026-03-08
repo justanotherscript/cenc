@@ -23,7 +23,7 @@ mkdir ~/wolfssl
 ```
 
 ```
-mv wolfssl-5.8.4-stable ~/wolfssl/
+mv wolfssl-5.8.4 ~/wolfssl/
 ```
 
 ```
@@ -39,7 +39,7 @@ mkdir -p src build install
 ```
 
 ```
-mv wolfssl-5.8.4-stable ~/wolfssl/src/wolfssl
+mv wolfssl-5.8.4 ~/wolfssl/src/wolfssl
 ```
 
 ```
@@ -66,6 +66,10 @@ gmake install
 
 
 The binary gets compiled from ~/wolfssl
+```
+cd ..
+```
+
 ```
 cd ..
 ```
