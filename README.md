@@ -39,7 +39,7 @@ cenc -d -i test.pdf.crypt -o test.pdf
 
 linux               ok
 freebsd|hardenedbsd ok
-openbsd             ok
+netbsd|openbsd      ok
 macos/darwin        wip
 
 -- eof --
