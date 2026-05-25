@@ -7,7 +7,7 @@ Dependency: libwolfssl-dev
 gcc cenc.c -o cenc -lwolfssl --static
 ```
 
-### FreeBSD, NetBSD and OpenBSD:
+### FreeBSD/HardenedBSD and NetBSD/OpenBSD:
 
 information: On OpenBSD these instructions are only to get the binary compiled without messing with the systems own crypto lib.
 
